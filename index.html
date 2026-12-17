@@ -1074,41 +1074,41 @@
 
 
 
-            <!-- SECCIÓN: APUNTES (COTIZADOR COMPACTO + PLANTILLAS + BLOC DE NOTAS) -->
+            <!-- SECCIÓN: APUNTES (COTIZADOR + PLANTILLAS + BLOC DE NOTAS) -->
 
-            <section id="apuntes-section-container" class="hidden space-y-6 max-w-5xl mx-auto">
+            <section id="apuntes-section-container" class="hidden space-y-6 max-w-6xl mx-auto">
 
                 
 
-                <!-- 1. GENERADOR DE PRESENTACIÓN DE COTIZACIÓN COMPACTO -->
+                <!-- 1. PRESENTACIÓN DE COTIZACIÓN BBVA -->
 
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
                     
 
-                    <!-- FORMULARIO IZQUIERDA (CASILLAS LIBRES SIN FLECHAS) -->
+                    <!-- FORMULARIO IZQUIERDA (CASILLAS LIBRES SIN FLECHAS + FUENTE LEGIBLE) -->
 
-                    <div class="lg:col-span-7 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 p-4 rounded-xl border border-slate-800 shadow-lg text-white">
+                    <div class="lg:col-span-7 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 p-5 rounded-2xl border border-slate-800 shadow-xl text-white">
 
-                        <div class="flex items-center justify-between gap-2 mb-3 border-b border-slate-800 pb-2">
+                        <div class="flex items-center justify-between gap-3 mb-4 border-b border-slate-800 pb-3">
 
                             <div>
 
-                                <h3 class="text-sm font-black uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
+                                <h3 class="text-base font-black uppercase tracking-wider text-amber-400 flex items-center gap-2">
 
-                                    <i data-lucide="calculator" class="w-4 h-4 text-amber-400"></i>
+                                    <i data-lucide="calculator" class="w-5 h-5 text-amber-400"></i>
 
                                     Presentación de Cotización BBVA
 
                                 </h3>
 
-                                <p class="text-[10px] text-slate-400">Escribe libremente en cada casilla.</p>
+                                <p class="text-xs text-slate-400 mt-0.5">Escribe libremente en cada casilla.</p>
 
                             </div>
 
-                            <button type="button" onclick="clearQuoteForm()" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 rounded-md text-[10px] font-bold flex items-center gap-1 transition-all">
+                            <button type="button" onclick="clearQuoteForm()" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all shrink-0">
 
-                                <i data-lucide="rotate-ccw" class="w-3 h-3"></i>
+                                <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
 
                                 Limpiar
 
@@ -1118,15 +1118,15 @@
 
 
 
-                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 text-[11px]">
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 text-xs">
 
                             <!-- Nombre de Cliente -->
 
                             <div class="sm:col-span-5">
 
-                                <label class="block font-extrabold text-slate-300 uppercase tracking-wider text-[9px] mb-0.5">Nombre de Cliente</label>
+                                <label class="block font-extrabold text-slate-300 uppercase tracking-wider text-[11px] mb-1">Nombre de Cliente</label>
 
-                                <input type="text" id="q-name" oninput="updateQuotePreview()" placeholder="Ej. Sr. Farai" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-amber-400">
+                                <input type="text" id="q-name" oninput="updateQuotePreview()" placeholder="Ej. Sr. Farai" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-amber-400">
 
                             </div>
 
@@ -1136,9 +1136,9 @@
 
                             <div class="sm:col-span-5">
 
-                                <label class="block font-extrabold text-cyan-400 uppercase tracking-wider text-[9px] mb-0.5">Modelo</label>
+                                <label class="block font-extrabold text-cyan-400 uppercase tracking-wider text-[11px] mb-1">Modelo</label>
 
-                                <input type="text" id="q-model" oninput="updateQuotePreview()" placeholder="Ej. Jolion Active" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-500">
+                                <input type="text" id="q-model" oninput="updateQuotePreview()" placeholder="Ej. Jolion Active" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-500">
 
                             </div>
 
@@ -1148,9 +1148,9 @@
 
                             <div class="sm:col-span-2">
 
-                                <label class="block font-extrabold text-cyan-400 uppercase tracking-wider text-[9px] mb-0.5">Año</label>
+                                <label class="block font-extrabold text-cyan-400 uppercase tracking-wider text-[11px] mb-1">Año</label>
 
-                                <input type="text" id="q-year" oninput="updateQuotePreview()" placeholder="2027" class="w-full px-2 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-500">
+                                <input type="text" id="q-year" oninput="updateQuotePreview()" placeholder="2027" class="w-full px-2.5 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-500">
 
                             </div>
 
@@ -1160,9 +1160,9 @@
 
                             <div class="sm:col-span-4">
 
-                                <label class="block font-extrabold text-cyan-400 uppercase tracking-wider text-[9px] mb-0.5">Precio de lista</label>
+                                <label class="block font-extrabold text-cyan-400 uppercase tracking-wider text-[11px] mb-1">Precio de lista</label>
 
-                                <input type="text" id="q-price" oninput="updateQuotePreview()" placeholder="Ej. 399,900" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-500">
+                                <input type="text" id="q-price" oninput="updateQuotePreview()" placeholder="Ej. 399,900" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-500">
 
                             </div>
 
@@ -1172,9 +1172,9 @@
 
                             <div class="sm:col-span-4">
 
-                                <label class="block font-extrabold text-purple-400 uppercase tracking-wider text-[9px] mb-0.5">Descripción de bono o descuento</label>
+                                <label class="block font-extrabold text-purple-400 uppercase tracking-wider text-[11px] mb-1">Descripción de bono o descuento</label>
 
-                                <input type="text" id="q-bono-label" oninput="updateQuotePreview()" placeholder="Ej. Bono mes / especial" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-purple-400">
+                                <input type="text" id="q-bono-label" oninput="updateQuotePreview()" placeholder="Ej. Bono mes / especial" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-purple-400">
 
                             </div>
 
@@ -1184,9 +1184,9 @@
 
                             <div class="sm:col-span-4">
 
-                                <label class="block font-extrabold text-purple-400 uppercase tracking-wider text-[9px] mb-0.5">Monto del bono</label>
+                                <label class="block font-extrabold text-purple-400 uppercase tracking-wider text-[11px] mb-1">Monto del bono</label>
 
-                                <input type="text" id="q-bono" oninput="updateQuotePreview()" placeholder="Ej. 20,000" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-purple-400">
+                                <input type="text" id="q-bono" oninput="updateQuotePreview()" placeholder="Ej. 20,000" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-purple-400">
 
                             </div>
 
@@ -1194,19 +1194,19 @@
 
                             <!-- Precio con descuento del bono: siempre visible + opción de ocultarlo -->
 
-                            <div class="sm:col-span-12 bg-slate-950/90 border border-purple-900/50 rounded-lg px-2.5 py-1.5 flex items-center justify-between gap-2">
+                            <div class="sm:col-span-12 bg-slate-950/90 border border-purple-900/50 rounded-xl px-3.5 py-2.5 flex items-center justify-between gap-3">
 
                                 <div class="flex items-center gap-2 min-w-0">
 
-                                    <span class="text-[9px] font-black uppercase tracking-wider text-purple-300 shrink-0">Precio con descuento del bono:</span>
+                                    <span class="text-[11px] font-black uppercase tracking-wider text-purple-300 shrink-0">Precio con descuento del bono:</span>
 
-                                    <span id="q-discounted-value" class="text-xs font-black text-[#39FF14] truncate">$0</span>
+                                    <span id="q-discounted-value" class="text-sm font-black text-[#39FF14] truncate">$0</span>
 
                                 </div>
 
-                                <label class="flex items-center gap-1.5 cursor-pointer select-none font-bold text-slate-300 text-[10px] shrink-0">
+                                <label class="flex items-center gap-2 cursor-pointer select-none font-bold text-slate-300 text-xs shrink-0">
 
-                                    <input type="checkbox" id="q-hide-discounted-price" onchange="updateQuotePreview()" class="rounded text-purple-500 focus:ring-purple-500 bg-slate-900 border-slate-700 w-3.5 h-3.5">
+                                    <input type="checkbox" id="q-hide-discounted-price" onchange="updateQuotePreview()" class="rounded text-purple-500 focus:ring-purple-500 bg-slate-900 border-slate-700 w-4 h-4">
 
                                     <span>Ocultar</span>
 
@@ -1220,9 +1220,9 @@
 
                             <div class="sm:col-span-4">
 
-                                <label class="block font-extrabold text-[#39FF14] uppercase tracking-wider text-[9px] mb-0.5">Enganche</label>
+                                <label class="block font-extrabold text-[#39FF14] uppercase tracking-wider text-[11px] mb-1">Enganche</label>
 
-                                <input type="text" id="q-enganche" oninput="updateQuotePreview()" placeholder="Ej. 200,000" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-[#39FF14]">
+                                <input type="text" id="q-enganche" oninput="updateQuotePreview()" placeholder="Ej. 200,000" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#39FF14]">
 
                             </div>
 
@@ -1232,9 +1232,9 @@
 
                             <div class="sm:col-span-4">
 
-                                <label class="block font-extrabold text-slate-300 uppercase tracking-wider text-[9px] mb-0.5">Tasa</label>
+                                <label class="block font-extrabold text-slate-300 uppercase tracking-wider text-[11px] mb-1">Tasa</label>
 
-                                <input type="text" id="q-tasa" oninput="updateQuotePreview()" placeholder="Ej. 10.49%" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-amber-400">
+                                <input type="text" id="q-tasa" oninput="updateQuotePreview()" placeholder="Ej. 10.49%" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-amber-400">
 
                             </div>
 
@@ -1244,9 +1244,9 @@
 
                             <div class="sm:col-span-4">
 
-                                <label class="block font-extrabold text-slate-300 uppercase tracking-wider text-[9px] mb-0.5">Plazo</label>
+                                <label class="block font-extrabold text-slate-300 uppercase tracking-wider text-[11px] mb-1">Plazo</label>
 
-                                <input type="text" id="q-plazo" oninput="updateQuotePreview()" placeholder="Ej. 72 meses" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-amber-400">
+                                <input type="text" id="q-plazo" oninput="updateQuotePreview()" placeholder="Ej. 72 meses" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-amber-400">
 
                             </div>
 
@@ -1254,17 +1254,17 @@
 
                             <!-- Comisión apertura -->
 
-                            <div class="sm:col-span-6 bg-slate-950/70 border border-slate-800 p-2 rounded-lg space-y-1">
+                            <div class="sm:col-span-6 bg-slate-950/70 border border-slate-800 p-2.5 rounded-xl space-y-1.5">
 
                                 <div class="flex items-center justify-between">
 
-                                    <label class="font-extrabold text-slate-300 uppercase tracking-wider text-[9px]">Comisión apertura</label>
+                                    <label class="font-extrabold text-slate-300 uppercase tracking-wider text-[11px]">Comisión apertura</label>
 
-                                    <span id="q-comision-auto-tag" class="text-[9px] font-black text-[#39FF14]">GRATIS</span>
+                                    <span id="q-comision-auto-tag" class="text-[11px] font-black text-[#39FF14]">GRATIS</span>
 
                                 </div>
 
-                                <input type="text" id="q-comision" oninput="updateQuotePreview()" placeholder="Vacío = GRATIS / Escribe monto" class="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white font-semibold focus:outline-none focus:ring-1 focus:ring-emerald-400">
+                                <input type="text" id="q-comision" oninput="updateQuotePreview()" placeholder="Vacío = GRATIS / Escribe monto" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-emerald-400">
 
                             </div>
 
@@ -1272,13 +1272,13 @@
 
                             <!-- Seguro primer año -->
 
-                            <div class="sm:col-span-6 bg-slate-950/70 border border-slate-800 p-2 rounded-lg space-y-1">
+                            <div class="sm:col-span-6 bg-slate-950/70 border border-slate-800 p-2.5 rounded-xl space-y-1.5">
 
-                                <div class="flex items-center justify-between gap-1.5">
+                                <div class="flex items-center justify-between gap-2">
 
-                                    <label class="font-extrabold text-slate-300 uppercase tracking-wider text-[9px]">Seguro primer año</label>
+                                    <label class="font-extrabold text-slate-300 uppercase tracking-wider text-[11px]">Seguro primer año</label>
 
-                                    <select id="q-seguro-sin-monto" onchange="updateQuotePreview()" class="bg-slate-900 border border-slate-700 text-[9px] font-bold text-cyan-400 rounded px-1.5 py-0.5 focus:outline-none">
+                                    <select id="q-seguro-sin-monto" onchange="updateQuotePreview()" class="bg-slate-900 border border-slate-700 text-[11px] font-bold text-cyan-400 rounded-md px-2 py-0.5 focus:outline-none">
 
                                         <option value="FINANCIADO">FINANCIADO</option>
 
@@ -1288,7 +1288,7 @@
 
                                 </div>
 
-                                <input type="text" id="q-seguro" oninput="updateQuotePreview()" placeholder="Monto (Contado) o vacío" class="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-400">
+                                <input type="text" id="q-seguro" oninput="updateQuotePreview()" placeholder="Monto (Contado) o vacío" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-400">
 
                             </div>
 
@@ -1298,9 +1298,9 @@
 
                             <div class="sm:col-span-6">
 
-                                <label class="block font-extrabold text-amber-400 uppercase tracking-wider text-[9px] mb-0.5">Mensualidad</label>
+                                <label class="block font-extrabold text-amber-400 uppercase tracking-wider text-[11px] mb-1">Mensualidad</label>
 
-                                <input type="text" id="q-mensualidad" oninput="updateQuotePreview()" placeholder="Ej. 3,560.42" class="w-full px-2.5 py-1.5 bg-slate-950 border border-amber-500/40 rounded-md text-white font-black focus:outline-none focus:ring-1 focus:ring-amber-400">
+                                <input type="text" id="q-mensualidad" oninput="updateQuotePreview()" placeholder="Ej. 3,560.42" class="w-full px-3 py-2 bg-slate-950 border border-amber-500/40 rounded-lg text-white text-xs font-black focus:outline-none focus:ring-1 focus:ring-amber-400">
 
                             </div>
 
@@ -1310,9 +1310,9 @@
 
                             <div class="sm:col-span-6">
 
-                                <label class="block font-extrabold text-cyan-300 uppercase tracking-wider text-[9px] mb-0.5">Texto libre para WhatsApp</label>
+                                <label class="block font-extrabold text-cyan-300 uppercase tracking-wider text-[11px] mb-1">Texto libre para WhatsApp</label>
 
-                                <input type="text" id="q-custom-note" oninput="updateQuotePreview()" placeholder="Escribe una nota o comentario extra..." class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-800 rounded-md text-white font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-400">
+                                <input type="text" id="q-custom-note" oninput="updateQuotePreview()" placeholder="Escribe una nota o comentario extra..." class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-lg text-white text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-cyan-400">
 
                             </div>
 
@@ -1322,15 +1322,15 @@
 
 
 
-                    <!-- VISTA PREVIA DERECHA MÁS COMPACTA -->
+                    <!-- VISTA PREVIA DERECHA (TAMAÑO Y FUENTE OPTIMIZADOS) -->
 
-                    <div class="lg:col-span-5 flex flex-col justify-between bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-lg text-white">
+                    <div class="lg:col-span-5 flex flex-col justify-between bg-slate-900 p-5 rounded-2xl border border-slate-800 shadow-xl text-white">
 
                         <div>
 
-                            <div class="flex items-center justify-between mb-2.5 border-b border-slate-800 pb-2">
+                            <div class="flex items-center justify-between mb-3 border-b border-slate-800 pb-3">
 
-                                <h3 class="text-xs font-black uppercase tracking-wider text-[#39FF14] flex items-center gap-1.5">
+                                <h3 class="text-sm font-black uppercase tracking-wider text-[#39FF14] flex items-center gap-2">
 
                                     <i data-lucide="message-square" class="w-4 h-4"></i>
 
@@ -1342,9 +1342,9 @@
 
 
 
-                            <div class="bg-[#005c4b] p-3 rounded-xl rounded-tr-sm border border-emerald-800/60 max-h-[310px] overflow-y-auto custom-scroll">
+                            <div class="bg-[#005c4b] p-4 rounded-2xl rounded-tr-sm border border-emerald-800/60 max-h-[380px] overflow-y-auto custom-scroll">
 
-                                <pre id="quote-preview-text" class="text-[11px] text-white font-sans whitespace-pre-wrap leading-snug select-all"></pre>
+                                <pre id="quote-preview-text" class="text-xs text-white font-sans whitespace-pre-wrap leading-relaxed select-all"></pre>
 
                             </div>
 
@@ -1352,11 +1352,11 @@
 
 
 
-                        <div class="mt-3">
+                        <div class="mt-4">
 
-                            <button type="button" onclick="copyQuoteText()" class="w-full py-2 bg-gradient-to-r from-cyan-500 to-indigo-500 hover:from-cyan-400 hover:to-indigo-400 text-slate-950 font-black rounded-lg text-[11px] uppercase tracking-wider flex items-center justify-center gap-1.5 shadow transition-all">
+                            <button type="button" onclick="copyQuoteText()" class="w-full py-2.5 bg-gradient-to-r from-cyan-500 to-indigo-500 hover:from-cyan-400 hover:to-indigo-400 text-slate-950 font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all">
 
-                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <i data-lucide="copy" class="w-4 h-4"></i>
 
                                 Copiar Texto
 
@@ -1372,17 +1372,17 @@
 
                 <!-- 2. PLANTILLAS RÁPIDAS Y BLOC DE NOTAS -->
 
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
 
                     
 
                     <!-- PLANTILLAS RÁPIDAS -->
 
-                    <div class="lg:col-span-6 bg-white p-4 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                    <div class="lg:col-span-6 bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
 
-                        <div class="border-b border-slate-100 pb-2">
+                        <div class="border-b border-slate-100 pb-2.5">
 
-                            <h3 class="text-sm font-black uppercase tracking-wider text-slate-800 flex items-center gap-1.5">
+                            <h3 class="text-sm font-black uppercase tracking-wider text-slate-800 flex items-center gap-2">
 
                                 <i data-lucide="zap" class="w-4 h-4 text-amber-500"></i>
 
@@ -1390,13 +1390,13 @@
 
                             </h3>
 
-                            <p class="text-[11px] text-slate-500">Copia mensajes frecuentes con un solo clic.</p>
+                            <p class="text-xs text-slate-500 mt-0.5">Copia mensajes frecuentes con un solo clic.</p>
 
                         </div>
 
 
 
-                        <div id="quick-templates-container" class="space-y-2.5"></div>
+                        <div id="quick-templates-container" class="space-y-3"></div>
 
                     </div>
 
@@ -1404,15 +1404,15 @@
 
                     <!-- BLOC DE APUNTES LIBRES -->
 
-                    <div class="lg:col-span-6 bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between space-y-2.5">
+                    <div class="lg:col-span-6 bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between space-y-3">
 
                         <div>
 
-                            <div class="flex items-center justify-between border-b border-slate-100 pb-2 mb-2.5">
+                            <div class="flex items-center justify-between border-b border-slate-100 pb-2.5 mb-3">
 
                                 <div>
 
-                                    <h3 class="text-sm font-black uppercase tracking-wider text-slate-800 flex items-center gap-1.5">
+                                    <h3 class="text-sm font-black uppercase tracking-wider text-slate-800 flex items-center gap-2">
 
                                         <i data-lucide="sticky-note" class="w-4 h-4 text-cyan-500"></i>
 
@@ -1420,11 +1420,11 @@
 
                                     </h3>
 
-                                    <p class="text-[11px] text-slate-500">Se guarda automáticamente en este navegador.</p>
+                                    <p class="text-xs text-slate-500 mt-0.5">Se guarda automáticamente en este navegador.</p>
 
                                 </div>
 
-                                <button type="button" onclick="clearScratchpad()" class="text-[10px] font-bold text-rose-500 hover:text-rose-700 px-2 py-1 rounded hover:bg-rose-50 transition-all">
+                                <button type="button" onclick="clearScratchpad()" class="text-xs font-bold text-rose-500 hover:text-rose-700 px-2.5 py-1 rounded-lg hover:bg-rose-50 transition-all">
 
                                     Limpiar
 
@@ -1432,11 +1432,11 @@
 
                             </div>
 
-                            <textarea id="apuntes-scratchpad" oninput="saveScratchpad()" rows="7" placeholder="Escribe aquí pendientes, datos temporales de clientes, comparativas o notas rápidas..." class="w-full p-3 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-800 font-medium leading-relaxed focus:outline-none focus:ring-2 focus:ring-cyan-500 custom-scroll"></textarea>
+                            <textarea id="apuntes-scratchpad" oninput="saveScratchpad()" rows="7" placeholder="Escribe aquí pendientes, datos temporales de clientes, comparativas o notas rápidas..." class="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 font-medium leading-relaxed focus:outline-none focus:ring-2 focus:ring-cyan-500 custom-scroll"></textarea>
 
                         </div>
 
-                        <div class="flex items-center justify-between text-[10px] font-bold text-slate-400">
+                        <div class="flex items-center justify-between text-xs font-bold text-slate-400">
 
                             <span id="scratchpad-status">Guardado automático activo</span>
 
@@ -2252,9 +2252,17 @@
 
 
 
-            // Monto total: sumando enganche + apertura + seguro contado, descontando el bono
+            // Lógica de "USTED SOLO PAGARIA:":
 
-            const totalMonto = (engancheNum || 0) + (comisionNum || 0) + (seguroNum || 0) - (bonoNum || 0);
+            // - Si se muestra el precio con descuento del bono (no oculto y con precio de lista), el bono ya se descontó al precio -> enganche + apertura + seguro.
+
+            // - Si se oculta el precio con descuento del bono (se respeta precio de lista y el bono se aplica sobre enganche/descuento del total), se descuenta el bono.
+
+            const showDiscountedInWhatsapp = !hideDiscountedPrice && discountedNum !== null;
+
+            const bonoDeduction = showDiscountedInWhatsapp ? 0 : (bonoNum || 0);
+
+            const ustedSoloPagaria = (engancheNum || 0) + (comisionNum || 0) + (seguroNum || 0) - bonoDeduction;
 
 
 
@@ -2288,7 +2296,7 @@
 
 
 
-            if (!hideDiscountedPrice && discountedNum !== null) {
+            if (showDiscountedInWhatsapp) {
 
                 lines.push(`PRECIO CON DESCUENTO DEL BONO: *${formatMXN(discountedNum, 0)}*`);
 
@@ -2310,7 +2318,9 @@
 
             lines.push(`MENSUALIDAD: *${rawMensualidad ? formatFreeTextAmount(rawMensualidad, 2) : '$0.00'}*`);
 
-            lines.push(`MONTO TOTAL: *${formatMXN(totalMonto, 2)}*`);
+            lines.push('');
+
+            lines.push(`USTED SOLO PAGARIA: *${formatMXN(ustedSoloPagaria, 2)}*`);
 
 
 
@@ -2398,7 +2408,7 @@
 
                 const card = document.createElement('div');
 
-                card.className = "bg-slate-50 border border-slate-200 rounded-lg p-3 space-y-1.5";
+                card.className = "bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-2";
 
                 card.innerHTML = `
 
@@ -2406,9 +2416,9 @@
 
                         <span class="text-xs font-black text-slate-800">${tpl.title}</span>
 
-                        <button type="button" onclick="copyTemplate(${idx})" class="px-2.5 py-1 bg-slate-900 hover:bg-slate-800 text-white rounded-md text-[10px] font-bold flex items-center gap-1 shrink-0 transition-all">
+                        <button type="button" onclick="copyTemplate(${idx})" class="px-3 py-1 bg-slate-900 hover:bg-slate-800 text-white rounded-lg text-[11px] font-bold flex items-center gap-1.5 shrink-0 transition-all">
 
-                            <i data-lucide="copy" class="w-3 h-3 text-cyan-400"></i>
+                            <i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-400"></i>
 
                             Copiar
 
@@ -2416,7 +2426,7 @@
 
                     </div>
 
-                    <p class="text-[11px] text-slate-600 whitespace-pre-wrap leading-relaxed">${tpl.text}</p>
+                    <p class="text-xs text-slate-600 whitespace-pre-wrap leading-relaxed">${tpl.text}</p>
 
                 `;
 
